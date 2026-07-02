@@ -1,0 +1,19 @@
+Link Analysis Report
+
+1. Inode Numbers
+Original file and hard link shared the same inode number.
+The symbolic link had a different inode number.
+
+2. Hard Link vs Symbolic Link
+Hard link points directly to the file data.
+Symbolic link points to the original file path.
+
+3. Effect of Deleting Original File
+The hard link continued to work after deleting the original file.
+The symbolic link became broken because the original file was removed.
+
+4. Metadata
+Metadata was collected using ls -li and stat commands.
+
+5. Conclusion
+Hard links remain usable after the original file is deleted, while symbolic links become invalid if the original file is removed.

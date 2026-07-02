@@ -1,0 +1,14 @@
+1. ls -li
+Displayed inode numbers of the original file, hard link, and symbolic link.
+
+2. ln
+Created both a hard link and a symbolic link.
+
+3. rm
+Deleted the original file to observe link behavior.
+
+4. stat
+Displayed detailed metadata of the hard link and symbolic link.
+
+5. cat
+Displayed the Link_Analysis_Report.txt file for verification.

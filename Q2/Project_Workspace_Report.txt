@@ -1,0 +1,23 @@
+Project Workspace Report
+
+1. Directory Structure Created
+Project_Docs directory and project.txt file were created successfully.
+
+2. File Permissions
+Before:
+Project_Docs: drwxr-xr-x
+project.txt: -rw-r--r--
+
+After:
+Project_Docs: drwx------
+project.txt: -rw-------
+
+3. Ownership Details
+Owner: yash2405
+Group: yash2405
+
+4. Umask Value
+0022
+
+5. Permission Explanation
+Permissions restrict unauthorized users from reading, writing, or modifying project files. Only the owner has full access to the workspace, improving security.

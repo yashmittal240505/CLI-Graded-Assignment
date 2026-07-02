@@ -1,0 +1,24 @@
+IO Investigation Report
+
+1. Open Files
+Open file descriptors were identified using:
+ls /proc/$$/fd
+
+2. File Descriptor Observations
+The shell displayed file descriptors such as 0, 1, 2 and others.
+0 = Standard Input
+1 = Standard Output
+2 = Standard Error
+
+3. Output and Error Redirection
+Output was redirected to log.txt using:
+echo "System started" > log.txt
+
+Error output was redirected to error.txt using:
+ls nofile 2> error.txt
+
+4. Resource Limits
+Resource limits were observed using the ulimit command.
+
+5. Linux File I/O Explanation
+Linux manages file input and output using file descriptors. Standard input, output, and error are represented by descriptors 0, 1, and 2. Redirection allows output and errors to be stored in files for logging and troubleshooting.

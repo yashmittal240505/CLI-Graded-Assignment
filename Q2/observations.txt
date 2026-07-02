@@ -1,0 +1,14 @@
+1. mkdir
+Created the Project_Docs directory for the project workspace.
+
+2. touch
+Created an empty file named project.txt.
+
+3. chmod
+Changed file and directory permissions to make the workspace secure.
+
+4. umask
+Displayed the default permission mask value (0022).
+
+5. ls -l and ls -ld
+Displayed file permissions and ownership details before and after modification.

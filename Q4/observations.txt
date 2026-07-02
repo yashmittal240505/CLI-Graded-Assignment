@@ -1,0 +1,14 @@
+1. cat
+Displayed the contents of log.txt.
+
+2. ls /proc/$$/fd
+Listed the open file descriptors of the current shell.
+
+3. ls nofile 2> error.txt
+Redirected the error message to error.txt.
+
+4. cat error.txt
+Displayed the redirected error message.
+
+5. ulimit -n
+Displayed the maximum number of open file descriptors allowed.

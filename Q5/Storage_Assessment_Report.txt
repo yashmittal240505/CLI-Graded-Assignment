@@ -1,0 +1,19 @@
+Storage Assessment Report
+
+1. Available Storage Devices
+Storage devices were identified using the lsblk command.
+
+2. Mounted File Systems
+Mounted file systems were displayed using the df -h command.
+
+3. Disk Usage Statistics
+Disk usage information showed available and used storage space.
+
+4. Inode Utilization
+Inode usage was displayed using the df -i command.
+
+5. Storage Health Observations
+The storage showed sufficient free space and normal inode utilization.
+
+6. Recommendations
+Regularly monitor disk usage, clean unnecessary files, and check storage health periodically.
